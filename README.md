@@ -83,33 +83,48 @@ My approach is built around continuous learning, responsible research, and ethic
 
 My vulnerability research contributions have received recognition from various organizations through certificates, acknowledgments, Hall of Fame listings, and rewards.
 
-- **59+ Certificates** — Cybersecurity research and vulnerability disclosure recognition.
-- **11+ Hall of Fame Entries** — National and international security recognition.
-- **Responsible Disclosure** — Contributions to organizations through coordinated vulnerability reporting.
+- **64 Certificates** — Cybersecurity research and vulnerability disclosure recognition.
+- **11 Hall of Fame Entries** — National and international security recognition.
+- **14 Rewards** — Appreciation and rewards from vulnerability disclosure programs.
 
-### Selected Recognition (2025–2026)
+### Rewards (Appreciation & Swag)
 
-| Organization | Recognition | Year |
+| Organization | Year | Recognition |
 |---|---|---|
-| **Bayer Global** | Hall of Fame — Security Researcher | 2026 |
-| **University of Texas at Austin** | Security Hall of Fame — 2 information disclosures, 1 misconfiguration, 1 credential discovery | 2026 |
-| **Bournemouth University** | Security Hall of Fame — Vulnerability Discovery | 2026 |
-| Radboud Universiteit | Security Hall of Fame | 2025–2026 |
-| Detik.com | Certificate of Appreciation & Merchandise | 2025 |
-| DQLab | Certificate of Appreciation & Monetary Reward | 2025 |
-| Xeratic | Certificate of Appreciation & Monetary Reward | 2025 |
-| Universitas Islam Depok | Certificate of Appreciation & Bounty | 2025 |
-| TransJakarta CSIRT | White Hacker Program | 2025 |
-| Politeknik Siber Cerdika International | White Hacker Program | 2025 |
-| Diskominfo Kutai Kartanegara | White Hat Program | 2025 |
-| Sumedangkab CSIRT | Hall of Fame — Keamanan Siber | 2025 |
-| Kaskus | Hall of Fame — Keamanan Siber | 2025 |
-| BPBD Kota Magelang | Official Appreciation & Media Recognition | 2025 |
-| PT. CODEPOLITAN INTEGRASI INDONESIA | Hall of Fame — Security Contributors | 2025 |
+| **Detik.com** | 2025 | Certificate of Appreciation, Exclusive T-Shirt, Tumbler |
+| **Universitas Islam Depok** | 2025 | Monetary Bounty, Certificate of Appreciation |
+| **Vidio.com** | 2025 | Platinum Voucher (6 Months) |
+| **University of Texas at Austin** | 2026 | UT ISO Challenge Coin, Handwritten Thanks Letter, Exclusive Stickers |
+| **PT Cloud Hosting Indonesia** | 2026 | VPS Console Credit |
+| **Planetban** | 2026 | Planet Ban Gift Voucher |
+| **Citrahost.com** | 2026 | Free Domain (.web.id / .biz.id / .my.id) |
+| **DQLab** | 2026 | Monetary Bounty, Certificate of Appreciation |
+| **Xeratic** | 2026 | Monetary Bounty, Certificate of Appreciation |
+| **Scola.id** | 2026 | Monetary Bounty |
+| **Rumbo.id** | 2026 | Monetary Bounty |
+| **Englite.id** | 2026 | English Proficiency Test Course (Standard Package) |
+| **Devata Studio** | 2026 | Official Letter of Appreciation, Free Access to Blender 3D Generalist Course |
+| **Skilvul** | 2026 | 4 Free Skillbadges |
 
 For more information and supporting documentation, visit my portfolio.
 
 **[View Certificates, Rewards & Hall of Fame →](https://www.harisaidhin.my.id/)**
+
+## Hall of Fame
+
+| Organization | Recognition |
+|---|---|
+| **Bayer Global** | Hall of Fame — Security Researcher |
+| **University of Texas at Austin** | Security Hall of Fame — Vulnerability Discovery |
+| **Bournemouth University** | Security Hall of Fame — Vulnerability Discovery |
+| **Radboud Universiteit** | Security Hall of Fame — Vulnerability Discovery |
+| **LabelBooking.nl** | International Coordinated Vulnerability Disclosure Program |
+| **Diskominfo Kutai Kartanegara** | White Hat Program — Security Vulnerability Finder |
+| **Politeknik Siber Cerdika International** | CSIRT Leaderboard White Hacker Program |
+| **TransJakarta CSIRT** | White Hacker Program — Coordinated Vulnerability Disclosure |
+| **Kaskus** | Hall of Fame — Penetration Tester |
+| **Codepolitan** | Hall of Fame — Security Contributors |
+| **Sumedangkab CSIRT** | Hall of Fame — Cybersecurity |
 
 ## Featured Research
 
