@@ -12,14 +12,12 @@
   <a href="mailto:haris.aidhin@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-18181B?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-
-   <a href="https://www.linkedin.com/in/haris-aidhin-ramadhan-757374313/">
+  <a href="https://www.linkedin.com/in/haris-aidhin-ramadhan-757374313/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-
+  </a>
   <a href="https://medium.com/@haris.aidhin/">
-     <img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" />
-</a>
+    <img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -86,28 +84,28 @@ My approach is built around continuous learning, responsible research, and ethic
 My vulnerability research contributions have received recognition from various organizations through certificates, acknowledgments, Hall of Fame listings, and rewards.
 
 - **59+ Certificates** — Cybersecurity research and vulnerability disclosure recognition.
-- **11 Hall of Fame Entries** — National and international security recognition.
+- **11+ Hall of Fame Entries** — National and international security recognition.
 - **Responsible Disclosure** — Contributions to organizations through coordinated vulnerability reporting.
 
-### Selected Recognition
+### Selected Recognition (2025–2026)
 
-| Organization | Recognition |
-|---|---|
-| University of Texas at Austin | Security Hall of Fame & ISO Challenge Coin |
-| Bournemouth University | Security Hall of Fame - Vulnerability Discovery |
-| Radboud Universiteit | Security Hall of Fame|
-| Bayer Global | Hall of Fame - Security Researcher|
-| Detik.com | Certificate of Appreciation & Merchandise |
-| DQLab | Certificate of Appreciation & Monetary Reward |
-| Xeratic | Certificate of Appreciation & Monetary Reward |
-| Universitas Islam Depok | Certificate of Appreciation & Bounty |
-| TransJakarta CSIRT | White Hacker Program |
-| Politeknik Siber Cerdika International | White Hacker Program |
-| Diskominfo Kutai Kartanegara | White Hat Program |
-| Sumedangkab CSIRT | Hall of Fame - Keamanan Siber |
-| Kaskus | Hall of Fame - Keamanan Siber |
-| BPBD Kota Magelang | Official Appreciation & Media Recognition |
-| PT. CODEPOLITAN INTEGRASI INDONESIA | Hall of Fame - Security Contributors|
+| Organization | Recognition | Year |
+|---|---|---|
+| **Bayer Global** | Hall of Fame — Security Researcher | 2026 |
+| **University of Texas at Austin** | Security Hall of Fame — 2 information disclosures, 1 misconfiguration, 1 credential discovery | 2026 |
+| **Bournemouth University** | Security Hall of Fame — Vulnerability Discovery | 2026 |
+| Radboud Universiteit | Security Hall of Fame | 2025–2026 |
+| Detik.com | Certificate of Appreciation & Merchandise | 2025 |
+| DQLab | Certificate of Appreciation & Monetary Reward | 2025 |
+| Xeratic | Certificate of Appreciation & Monetary Reward | 2025 |
+| Universitas Islam Depok | Certificate of Appreciation & Bounty | 2025 |
+| TransJakarta CSIRT | White Hacker Program | 2025 |
+| Politeknik Siber Cerdika International | White Hacker Program | 2025 |
+| Diskominfo Kutai Kartanegara | White Hat Program | 2025 |
+| Sumedangkab CSIRT | Hall of Fame — Keamanan Siber | 2025 |
+| Kaskus | Hall of Fame — Keamanan Siber | 2025 |
+| BPBD Kota Magelang | Official Appreciation & Media Recognition | 2025 |
+| PT. CODEPOLITAN INTEGRASI INDONESIA | Hall of Fame — Security Contributors | 2025 |
 
 For more information and supporting documentation, visit my portfolio.
 
@@ -130,13 +128,26 @@ Some vulnerability categories I have explored include:
 - Subdomain Takeover
 - Authentication & Authorization Issues
 
+**Recent CVE PoC:** **CVE-2025-68645** — Zimbra Collaboration Suite Path Traversal (unauthenticated arbitrary file read). PoC available at [HarisAidhin/Poc_CVE-2025-68645](https://github.com/HarisAidhin/Poc_CVE-2025-68645).
+
 All security research is conducted with an emphasis on authorized testing, minimal impact, and responsible disclosure.
 
 ## Projects & Contributions
 
 I use GitHub to document my technical learning, security research, development experiments, and useful tools.
 
-Areas of development include:
+**Active Security Tools**
+
+- **[blh-scanner](https://github.com/HarisAidhin/blh-scanner)** — Mass scanner for detecting Broken Link Hijacking (BLH) on social media links. Supports multiple platforms and outputs JSON/HTML reports.
+- **[Poc_CVE-2025-68645](https://github.com/HarisAidhin/Poc_CVE-2025-68645)** — Proof-of-concept exploit for Zimbra path traversal (CVE-2025-68645).
+
+**Other Development & Learning Projects**
+
+- **[tugasvisualisasi](https://github.com/HarisAidhin/tugasvisualisasi)** — Python data analysis and Streamlit dashboard experiments.
+- **[dashboard_grafik](https://github.com/HarisAidhin/dashboard_grafik)** — Sales data visualization dashboard.
+- **[uts_visualisasidata](https://github.com/HarisAidhin/uts_visualisasidata)** — Interactive Superstore analytics dashboard using Streamlit + Plotly.
+
+**Areas of development include:**
 
 - Security testing utilities and automation scripts.
 - Python tools for security research.
@@ -172,12 +183,10 @@ I'm always open to connecting with cybersecurity enthusiasts, security researche
   </a>
   <a href="https://www.linkedin.com/in/haris-aidhin-ramadhan-757374313/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-
+  </a>
   <a href="https://medium.com/@haris.aidhin/">
-     <img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" />
-</a>
-  
+    <img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" />
+  </a>
 </p>
 
 ---
